@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Receitas Saudáveis - Ebooks para Emagrecimento</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f8fafc;
+    }
+
+    .hero-gradient {
+      background: linear-gradient(135deg, #096d00 0%, #10b981 100%);
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    }
+
+    .btn-primary {
+      background-color: #3b82f6;
+      transition: all 0.3s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: #2563eb;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 50px;
+      height: 50px;
+      background-color: #25D366;
+      color: #FFF;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 25px;
+      box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+      z-index: 100;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      transition: all 0.3s ease;
+      animation: pulse 1.5s infinite;
+    }
+
+    .whatsapp-float:hover {
+      background-color: #128C7E;
+      transform: scale(1.1);
+      box-shadow: 0 6px 16px rgba(37, 211, 102, 0.4);
+    }
+
+    .whatsapp-tooltip {
+      position: absolute;
+      right: 60px;
+      background: #25D366;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 5px;
+      box-shadow: 0 3px 15px rgba(0,0,0,0.2);
+      font-size: 14px;
+      font-weight: 500;
+      opacity: 0;
+      transition: all 0.3s ease;
+      pointer-events: none;
+      white-space: nowrap;
+      transform: translateX(10px);
+    }
+
+    .whatsapp-float:hover .whatsapp-tooltip {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+      }
+      50% {
+        transform: scale(1.05);
+      }
+      70% {
+        box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+      }
+      100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen">
+
+<!-- CRONÔMETRO -->
+<div id="countdown-timer" class="fixed top-0 left-0 w-full bg-red-600 text-white text-center py-4 text-sm font-semibold z-[9999] shadow-md">
+  ⏳ Oferta por tempo limitado: <span id="timer">15:00</span>
+</div>
+
+<!-- NAVBAR RESPONSIVA -->
+<nav class="bg-white shadow-lg">
+  <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/badfb1fb-6a10-4ec5-9874-21e0269de863.png"
+         alt="Logo Praticar Aqui" class="h-12" />
+
+    <div class="hidden md:flex space-x-8">
+      <a href="#" class="text-blue-600 font-medium">Início</a>
+      <a href="#mais-vendidos" class="text-gray-600 hover:text-blue-600">Mais Vendidos</a>
+      <a href="#servicos" class="text-gray-600 hover:text-blue-600">Nossos Produtos</a>
+      <a href="#sobre" class="text-gray-600 hover:text-blue-600">Sobre</a>
+    </div>
+
+    <!-- Botão mobile hamburguer (adicione JS se quiser funcionalidade) -->
+    <button class="md:hidden text-gray-600 focus:outline-none">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </div>
+</nav>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Receitas Saudáveis - Ebooks para Emagrecimento</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f8fafc;
+    }
+
+    .hero-gradient {
+      background: linear-gradient(135deg, #096d00 0%, #10b981 100%);
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    }
+
+    .btn-primary {
+      background-color: #3b82f6;
+      transition: all 0.3s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: #2563eb;
+    }
+
+    /* Botão WhatsApp Flutuante */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 60px;
+      height: 60px;
+      background-color: #25D366;
+      color: #FFF;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 30px;
+      box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+      z-index: 100;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      transition: all 0.3s ease;
+      animation: pulse 1.5s infinite;
+    }
+
+    .whatsapp-float:hover {
+      background-color: #128C7E;
+      transform: scale(1.1);
+      box-shadow: 0 6px 16px rgba(37, 211, 102, 0.4);
+    }
+
+    .whatsapp-tooltip {
+      position: absolute;
+      right: 80px;
+      background: #25D366;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 5px;
+      box-shadow: 0 3px 15px rgba(0,0,0,0.2);
+      font-size: 14px;
+      font-weight: 500;
+      opacity: 0;
+      transition: all 0.3s ease;
+      pointer-events: none;
+      white-space: nowrap;
+      transform: translateX(10px);
+    }
+
+    .whatsapp-float:hover .whatsapp-tooltip {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+      }
+      50% {
+        transform: scale(1.05);
+      }
+      70% {
+        box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+      }
+      100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .whatsapp-float {
+        width: 50px;
+        height: 50px;
+        font-size: 25px;
+        bottom: 20px;
+        right: 20px;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen">
+
+<!-- CRONÔMETRO -->
+<div id="countdown-timer" class="fixed top-0 left-0 w-full bg-red-600 text-white text-center py-6 text-sm font-semibold z-[9999] shadow-md">
+  ⏳ Oferta por tempo limitado: <span id="timer">15:00</span>
+</div>
+
+<!-- NAVBAR -->
+<nav class="bg-white shadow-lg">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="flex justify-between items-center py-4">
+      <div class="flex items-center space-x-8">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/badfb1fb-6a10-4ec5-9874-21e0269de863.png" alt="Logo" class="h-12" />
+        <div class="hidden md:flex space-x-6">
+          <a href="#" class="text-blue-600 font-medium">Início</a>
+          <a href="#maism vendidos" class="text-gray-600 hover:text-blue-600 transition">Mais Vendidos</a>
+          <a href="#servicos" class="text-gray-600 hover:text-blue-600 transition">Nossos Produtos</a>
+          <a href="#sobre" class="text-gray-600 hover:text-blue-600 transition">Sobre</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+<!-- Hero Section -->
+<section class="hero-gradient text-white py-20">
+  <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center">
+    <div class="md:w-1/2 mb-10 md:mb-0">
+      <h1 class="text-4xl md:text-5xl font-bold mb-6">
+        ❌ Cansada de dietas que não funcionam?
+      </h1>
+      <p class="text-xl mb-8 opacity-90">
+        <strong>✅ Com o Lift Detox, você elimina até 10kg naturalmente — com saúde, sem sofrimento. </strong>
+      </p>
+      <div class="flex flex-col sm:flex-row sm:space-x-4 space-y-4 sm:space-y-0">
+        <a
+          href="#produto"
+          class="bg-white text-blue-600 px-6 py-3 rounded-md font-medium hover:bg-gray-100 transition text-center"
+        >Quero Emagrecer Agora</a>
+        <a
+          href="#faq"
+          class="border border-white text-white px-6 py-3 rounded-md font-medium hover:bg-white hover:text-blue-600 transition text-center"
+        >Tire suas dúvidas</a>
+      </div>
+    </div>
+    <div class="md:w-1/2 flex justify-center mt-10 md:mt-0">
+      <div class="w-64 h-64 rounded-xl shadow-2xl overflow-hidden transform hover:scale-105 transition duration-500">
+        <iframe
+          class="w-full h-full object-cover"
+          src="https://www.youtube.com/embed/mkcaWfW8y3w"
+          title="Vídeo de Depoimento"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <a
+        href="#depoimentos"
+        class="mt-6 inline-block bg-green-600 hover:bg-green-700 text-white px-6 py-2 rounded-md text-sm font-semibold transition"
+      >Veja o que dizem sobre nosso produto</a>
+    </div>
+  </div>
+</section>
+
+<!-- Seção Motivacional -->
+<section class="py-16 md:py-24 bg-white">
+  <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center">
+    <div class="md:w-1/2 mb-10 md:mb-0">
+      <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
+        Transforme seu corpo, sua saúde e sua autoestima — começando hoje.
+      </h2>
+      <p class="text-gray-600 mb-4">
+        <strong>Tenha acesso a um tratamento natural, eficaz e acessível, aprovado por especialistas e com resultados reais.</strong>
+      </p>
+      <p class="text-gray-600 mb-6">
+        O Lift Detox Black foi desenvolvido para quem busca mais do que emagrecer: ele reduz inchaço, acelera o metabolismo e renova sua confiança ao ver o corpo mudar dia após dia — sem dietas extremas, sem academia, e com ingredientes 100% naturais.
+      </p>
+      <a href="#mais-vendidos" class="inline-block bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-md font-medium transition">
+        Conheça agora
+      </a>
+    </div>
+    <div class="md:w-1/2 flex justify-center relative">
+      <img
+        src="https://via.placeholder.com/400x400.png?text=Mulher+Saud%C3%A1vel"
+        alt="Mulher saudável"
+        class="max-w-md md:max-w-lg z-10 relative"
+      />
+    </div>
+  </div>
+</section>
+
+<!-- Benefícios Visuais -->
+<section class="max-w-6xl mx-auto px-4 py-16 bg-white">
+  <h2 class="text-4xl font-extrabold text-green-700 mb-12 text-center">
+    O que torna nosso Detox diferente e poderoso
+  </h2>
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10">
+    <div class="flex flex-col items-center text-center p-6 border rounded-lg shadow hover:shadow-lg transition">
+      <i class="fas fa-leaf text-green-600 text-5xl mb-4"></i>
+      <h3 class="font-semibold text-lg mb-2">100% Natural</h3>
+      <p class="text-gray-600 text-sm">Livre de químicos e aprovado por especialistas.</p>
+    </div>
+    <div class="flex flex-col items-center text-center p-6 border rounded-lg shadow hover:shadow-lg transition">
+      <i class="fas fa-bolt text-green-600 text-5xl mb-4"></i>
+      <h3 class="font-semibold text-lg mb-2">Turbo no Metabolismo</h3>
+      <p class="text-gray-600 text-sm">Resultados visíveis nos primeiros dias com energia extra no dia a dia.</p>
+    </div>
+    <div class="flex flex-col items-center text-center p-6 border rounded-lg shadow hover:shadow-lg transition">
+      <i class="fas fa-heartbeat text-green-600 text-5xl mb-4"></i>
+      <h3 class="font-semibold text-lg mb-2">Imunidade e Saúde em Alta</h3>
+      <p class="text-gray-600 text-sm">Sinta-se mais disposto(a) e leve a cada semana.</p>
+    </div>
+    <div class="flex flex-col items-center text-center p-6 border rounded-lg shadow hover:shadow-lg transition">
+      <i class="fas fa-smile-beam text-green-600 text-5xl mb-4"></i>
+      <h3 class="font-semibold text-lg mb-2">Autoestima Renovada</h3>
+      <p class="text-gray-600 text-sm">Veja a balança abaixar e volte a amar seu corpo.</p>
+    </div>
+  </div>
+</section>
+<!-- Seção Kits de Tratamento Lift Detox -->
+<section id="produto" class="py-12 bg-white">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl md:text-5xl font-bold text-center mb-4">
+      Escolha o seu <span class="text-green-400">KIT IDEAL</span> para o seu tratamento
+    </h2>
+    <p class="text-center text-lg md:text-xl mb-12">
+      Para melhores resultados indicamos os kits acima de 3 a 5 unidades.
+    </p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      
+      <!-- KIT 1 -->
+      <div class="bg-white text-gray-800 rounded-xl shadow-2xl p-6 flex flex-col items-center border-4 border-yellow-400 animate-pulse relative">
+        <div class="absolute top-2 left-2 bg-red-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow-md">
+          🔥 Mais Vendido
+        </div>
+        <div class="absolute top-2 right-2 bg-yellow-300 text-black text-xs font-bold px-3 py-1 rounded-full shadow-md">
+          🚨 Últimas Unidades
+        </div>
+        <img src="https://via.placeholder.com/200x200?text=5+Potes" alt="5 potes" class="mb-4">
+        <h3 class="font-bold text-lg mb-1">COMPRE 3 LEVE 5</h3>
+        <span class="text-xs bg-green-100 text-green-700 px-3 py-1 rounded-full font-semibold mb-2">DURAÇÃO DE 5 MESES</span>
+        <span class="text-xs bg-orange-100 text-orange-800 px-3 py-1 rounded-full font-semibold mb-4">💥 50% OFF</span>
+        <p class="text-xl font-bold text-green-700 mb-1">POR 12x DE</p>
+        <p class="text-3xl font-bold text-green-800 mb-1">R$34,67</p>
+        <p class="text-sm text-gray-600 mb-4">ou R$337,99 à vista</p>
+        <a href="https://ev.braip.com/ref?pl=plageykv&ck=chew8wl8&af=afimeo888q" class="bg-yellow-500 hover:bg-yellow-600 text-white font-bold py-2 px-4 rounded-md w-full text-center transition duration-300 ease-in-out">
+          Garantir Meu Kit Mais Vendido
+        </a>
+        <p class="text-xs text-gray-700 mt-3">Frete Grátis para todo Brasil</p>
+        <p class="text-sm text-green-800 font-semibold mt-2">✅ Recomendado por especialistas</p>
+        <p class="text-sm text-green-700 font-medium">💚 90% dos clientes escolhem esse kit</p>
+      </div>
+
+      <!-- KIT 2 -->
+      <div class="bg-white text-gray-800 rounded-xl shadow-lg p-6 flex flex-col items-center">
+        <img src="https://via.placeholder.com/200x200?text=1+Pote" alt="1 pote" class="mb-4">
+        <h3 class="font-bold text-lg mb-1">LEVE 1 POTE</h3>
+        <span class="text-xs bg-green-100 text-green-700 px-3 py-1 rounded-full font-semibold mb-2">DURAÇÃO DE 1 MÊS</span>
+        <span class="text-xs bg-yellow-200 text-yellow-800 px-3 py-1 rounded-full font-semibold mb-4">Valor Individual</span>
+        <p class="text-xl font-bold text-green-700 mb-1">POR 12x DE</p>
+        <p class="text-3xl font-bold text-green-800 mb-1">R$14,09</p>
+        <p class="text-sm text-gray-600 mb-4">ou R$137,99 à vista</p>
+        <a href="https://ev.braip.com/ref?pl=plag8o2v&ck=chew8wl8&af=afimeo888q" class="bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-4 rounded-md w-full text-center">
+          Comprar agora
+        </a>
+        <p class="text-xs text-gray-600 mt-3">Frete Grátis para todo Brasil</p>
+      </div>
+
+      <!-- KIT 3 -->
+      <div class="bg-white text-gray-800 rounded-xl shadow-lg p-6 flex flex-col items-center">
+        <img src="https://via.placeholder.com/200x200?text=3+Potes" alt="3 potes" class="mb-4">
+        <h3 class="font-bold text-lg mb-1">COMPRE 2 LEVE 3</h3>
+        <span class="text-xs bg-green-100 text-green-700 px-3 py-1 rounded-full font-semibold mb-2">DURAÇÃO DE 3 MESES</span>
+        <span class="text-xs bg-blue-100 text-blue-800 px-3 py-1 rounded-full font-semibold mb-4">28% OFF</span>
+        <p class="text-xl font-bold text-green-700 mb-1">POR 12x DE</p>
+        <p class="text-3xl font-bold text-green-800 mb-1">R$24,38</p>
+        <p class="text-sm text-gray-600 mb-4">ou R$237,99 à vista</p>
+        <a href="https://ev.braip.com/ref?pl=plar06ow&ck=chew8wl8&af=afimeo888q" class="bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-4 rounded-md w-full text-center">
+          Comprar agora
+        </a>
+        <p class="text-xs text-gray-600 mt-3">Frete Grátis para todo Brasil</p>
+      </div>
+
+      <!-- KIT 4 -->
+      <div class="bg-white text-gray-800 rounded-xl shadow-lg p-6 flex flex-col items-center">
+        <img src="https://via.placeholder.com/200x200?text=10+Potes" alt="10 potes" class="mb-4">
+        <h3 class="font-bold text-lg mb-1">COMPRE 5 LEVE 10</h3>
+        <span class="text-xs bg-green-100 text-green-700 px-3 py-1 rounded-full font-semibold mb-2">DURAÇÃO DE 8 MESES</span>
+        <span class="text-xs bg-red-100 text-red-800 px-3 py-1 rounded-full font-semibold mb-4">60% OFF</span>
+        <p class="text-xl font-bold text-green-700 mb-1">POR 12x DE</p>
+        <p class="text-3xl font-bold text-green-800 mb-1">R$65,53</p>
+        <p class="text-sm text-gray-600 mb-4">ou R$637,99 à vista</p>
+        <a href="https://ev.braip.com/ref?pl=pladerwz&ck=chew8wl8&af=afimeo888q" class="bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-4 rounded-md w-full text-center">
+          Comprar agora
+        </a>
+        <p class="text-xs text-gray-600 mt-3">Frete Grátis para todo Brasil</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Selos de Segurança -->
+<div class="max-w-5xl mx-auto mt-10 mb-6 px-4 flex flex-col md:flex-row items-center justify-center gap-4 text-sm text-gray-800 font-medium">
+  <div class="flex items-center gap-2 bg-yellow-100 text-yellow-800 px-4 py-2 rounded-full shadow-sm">
+    ⭐ Avaliado com <span class="font-bold text-yellow-900">4.9/5</span> por <span class="font-bold">10.000 clientes</span>
+  </div>
+  <div class="flex items-center gap-2 bg-green-100 text-green-800 px-4 py-2 rounded-full shadow-sm">
+    🔒 Site seguro • Envio imediato • Garantia de satisfação
+  </div>
+</div>
+<!-- Seção de Depoimentos -->
+<section id="depoimentos" class="py-12 bg-green-600">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-4xl font-extrabold text-white text-center mb-8">
+      Veja como nossos clientes mudaram de vida com o Detox!
+    </h2>
+
+    <div class="flex flex-wrap justify-center gap-8 bg-white rounded-md shadow-md p-6">
+      <!-- VÍDEO 1 -->
+      <div class="flex flex-col items-center w-full sm:w-96">
+        <div class="w-full aspect-video rounded-lg shadow-lg overflow-hidden hover:scale-105 transition-transform duration-300">
+          <iframe class="w-full h-full" src="https://www.youtube.com/embed/i9274HarmVg" title="Depoimento 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <a href="#produto" class="mt-4 bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-md font-semibold transition">Adquirir Agora</a>
+      </div>
+
+      <!-- VÍDEO 2 -->
+      <div class="flex flex-col items-center w-full sm:w-96">
+        <div class="w-full aspect-video rounded-lg shadow-lg overflow-hidden hover:scale-105 transition-transform duration-300">
+          <iframe class="w-full h-full" src="https://www.youtube.com/embed/jbttWbCbbuI" title="Depoimento 2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <a href="#produto" class="mt-4 bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-md font-semibold transition">Adquirir Agora</a>
+      </div>
+
+      <!-- VÍDEO 3 -->
+      <div class="flex flex-col items-center w-full sm:w-96">
+        <div class="w-full aspect-video rounded-lg shadow-lg overflow-hidden hover:scale-105 transition-transform duration-300">
+          <iframe class="w-full h-full" src="https://www.youtube.com/embed/PQSSL-aoTmI" title="Depoimento 3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <a href="#produto" class="mt-4 bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-md font-semibold transition">Adquirir Agora</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Seção Garantia -->
+<section class="max-w-6xl mx-auto px-4 py-12 bg-green-50 flex flex-col md:flex-row items-center justify-center space-y-6 md:space-y-0 md:space-x-10 rounded-lg shadow-md my-12">
+  <div class="flex items-center justify-center bg-green-600 text-white rounded-full w-24 h-24 shadow-lg">
+    <i class="fas fa-check-circle text-5xl"></i>
+  </div>
+  <div class="text-center md:text-left max-w-xl">
+    <h3 class="text-2xl font-bold text-green-700 mb-2">Garantia de 30 dias</h3>
+    <p class="text-green-900 text-lg font-semibold">Satisfação garantida ou seu dinheiro de volta!</p>
+  </div>
+</section>
+
+<!-- Seção Prova Social -->
+<section class="bg-white py-10">
+  <div class="max-w-6xl mx-auto px-4">
+    <h3 class="text-2xl font-bold text-center mb-6">Avaliações de Clientes</h3>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="border rounded-lg p-4 shadow text-sm">
+        <div class="flex items-center gap-3 mb-3">
+          <img src="https://randomuser.me/api/portraits/women/68.jpg" class="w-10 h-10 rounded-full">
+          <div>
+            <p class="font-bold">Mariana F.</p>
+            <p class="text-yellow-500 text-xs">★★★★★</p>
+          </div>
+        </div>
+        <p>"Comprei o kit com 5 potes e já estou no segundo. Me sinto mais leve, com energia e a barriga já diminuiu muito!"</p>
+      </div>
+
+      <div class="border rounded-lg p-4 shadow text-sm">
+        <div class="flex items-center gap-3 mb-3">
+          <img src="https://randomuser.me/api/portraits/men/34.jpg" class="w-10 h-10 rounded-full">
+          <div>
+            <p class="font-bold">Carlos M.</p>
+            <p class="text-yellow-500 text-xs">★★★★★</p>
+          </div>
+        </div>
+        <p>"Não acreditava em produtos assim, mas minha esposa comprou e resolvi testar. Já perdi 6kg em 30 dias!"</p>
+      </div>
+
+      <div class="border rounded-lg p-4 shadow text-sm">
+        <div class="flex items-center gap-3 mb-3">
+          <img src="https://randomuser.me/api/portraits/women/45.jpg" class="w-10 h-10 rounded-full">
+          <div>
+            <p class="font-bold">Fernanda L.</p>
+            <p class="text-yellow-500 text-xs">★★★★★</p>
+          </div>
+        </div>
+        <p>"Gostei demais! Entrega rápida, embalagem linda e estou sentindo a diferença no corpo e na disposição!"</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Seção FAQ -->
+<section id="faq" class="bg-gray-100 py-10">
+  <div class="max-w-3xl mx-auto px-4">
+    <h3 class="text-2xl font-bold text-center mb-6">Perguntas Frequentes</h3>
+    <div class="space-y-4">
+      <div class="bg-white p-4 rounded shadow">
+        <h4 class="font-bold text-lg">É seguro usar o Lift Detox Black?</h4>
+        <p class="text-gray-600">Sim! O produto é 100% natural, aprovado pela ANVISA e sem efeitos colaterais.</p>
+      </div>
+      <div class="bg-white p-4 rounded shadow">
+        <h4 class="font-bold text-lg">Em quanto tempo começo a ver resultados?</h4>
+        <p class="text-gray-600">A maioria dos clientes nota diferenças nos primeiros 7 a 15 dias, com uso contínuo.</p>
+      </div>
+      <div class="bg-white p-4 rounded shadow">
+        <h4 class="font-bold text-lg">Como faço para comprar?</h4>
+        <p class="text-gray-600">Basta escolher seu kit, clicar em "Comprar Agora" e finalizar seu pedido com segurança.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Botão Final -->
+<div class="text-center mt-8">
+  <a href="#produto" class="inline-block bg-blue-600 text-white font-semibold px-8 py-4 rounded-lg shadow hover:bg-blue-700 transition">
+    Adquirir Agora
+  </a>
+</div>
